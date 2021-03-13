@@ -11,4 +11,5 @@ Języki programowania:
 Java
 
 Krótki opis funkcjonalności:
+Aplikację można zamknąć
 
