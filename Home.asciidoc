@@ -1,16 +1,16 @@
-Skład:
+*Skład:*
 Konrad Stępniak
 Jan Janiszewski
 Kacper Baraniak 
 
-Temat:
+*Temat:*
 
-Rodzaj Aplikacji: 
+*Rodzaj Aplikacji: *
 Gra Komputerowa
 
-Języki programowania:
+*Języki programowania:*
 Java
 
-Krótki opis funkcjonalności:
+*Krótki opis funkcjonalności:*
 Aplikację można zamknąć
 
