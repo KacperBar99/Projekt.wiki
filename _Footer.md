@@ -1,0 +1,1 @@
+propozycje: zmiana kierunku grawitacji, przełączanie/wyłączanie hitboxów elementów planszy, 
