@@ -3,7 +3,7 @@ Konrad Stępniak
 Jan Janiszewski
 Kacper Baraniak 
 
-*Temat:*
+*Temat:* Gra platformowa z elementami łamigłówkowymi
 
 *Rodzaj Aplikacji:*
 Gra Komputerowa
