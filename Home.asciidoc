@@ -5,7 +5,9 @@ Jan Janiszewski
 Kacper Baraniak 
 Temat:
 
-Rodzaj Aplikacji:
+Rodzaj Aplikacji: 
+
+Gra Komputerowa
 
 Języki programowania:
 
