@@ -12,5 +12,5 @@ Gra Komputerowa
 Java
 
 *Krótki opis funkcjonalności:*
-Aplikację można zamknąć
+
 
