@@ -12,5 +12,5 @@ Gra Komputerowa
 Java
 
 *Krótki opis funkcjonalności:*
-Ruch postaci w lewo, prawo oraz skok. Zmiany kierunku grawitacji. Zmiany interakcji podłoża z postacią. System walki. Oddzielny Poziomy, mechanizm ich ładowania. Menu główne, ustawienia gry, wybór poziomu.
+Ruch postaci w lewo, prawo oraz skok. Zmiany kierunku grawitacji. Zmiany interakcji podłoża z postacią. System walki. Oddzielne Poziomy, mechanizm ich ładowania. Menu główne, ustawienia gry, wybór poziomu.
 
