@@ -20,5 +20,6 @@ Podstawowym elementem łamigłówkowym są zmiany interakcji podłoża z postaci
 W grze zaimplementowany jest prosty system walki z przeciwnikami.
 Gra posiada menu główne, ustawienia gry w których zmieniane mogą być takie parametry jak rozdzielczość gry, tryb okienkowy lub pełnoekranowy.
 Gra podzielona jest na poziomy, posiada funkcjonalność zapisu postępu w grze.
+Styl artystyczny gry będzie opierał się na grafikach niskiegj rozdzielczości (na tzw. pixelarcie)
 
 
