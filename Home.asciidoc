@@ -1,7 +1,7 @@
 *Skład:*
+Kacper Baraniak 
 Konrad Stępniak
 Jan Janiszewski
-Kacper Baraniak 
 
 *Temat:* Gra platformowa zręcznościowa z prostymi elementami łamigłówkowymi
 
