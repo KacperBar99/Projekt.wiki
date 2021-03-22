@@ -1,6 +1,6 @@
 *Skład:*
-Kacper Baraniak 
-Konrad Stępniak
+Kacper Baraniak, 
+Konrad Stępniak,
 Jan Janiszewski
 
 *Temat:* Gra platformowa zręcznościowa z prostymi elementami łamigłówkowymi
