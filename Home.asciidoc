@@ -20,6 +20,6 @@ Podstawowym elementem łamigłówkowym będzie odpowiednia kolejność interakcj
 W grze zaimplementowani są różni przeciwnicy.
 Gra posiada menu główne, ustawienia gry w których zmieniane mogą być parametry gry.
 Gra podzielona jest na poziomy, posiada funkcjonalność zapisu postępu w grze.
-Styl artystyczny gry będzie opierał się na grafikach niskiegj rozdzielczości (na tzw. pixelarcie)
+Styl artystyczny gry będzie opierał się na grafikach niskiej rozdzielczości (na tzw. pixelarcie)
 
 
