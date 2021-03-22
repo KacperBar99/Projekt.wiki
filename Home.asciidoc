@@ -17,7 +17,7 @@ Postać jest animowana zarówno dla animacji chodzenia i skakania. Postać może
 Opisane powyżej umiejętności postaci uzależnione są od ulepszaczy postaci, wpływającej na jej stan i umożliwiającej jej wykonywanie wymienionych czynności (double-jump, dash).
 Gracz posiada możliwość zmiany wektora grawitacji postaci. Działanie to jest również uzależnione od ulepszenia dla postaci, które postać nabywa w trakcie bądź automatycznie na początku nowej planszy.
 Podstawowym elementem łamigłówkowym będzie odpowiednia kolejność interakcji postaci z podłożami.
-W grze zaimplementowany jest prosty system walki z przeciwnikami.
+W grze zaimplementowani są różni przeciwnicy.
 Gra posiada menu główne, ustawienia gry w których zmieniane mogą być parametry gry.
 Gra podzielona jest na poziomy, posiada funkcjonalność zapisu postępu w grze.
 Styl artystyczny gry będzie opierał się na grafikach niskiegj rozdzielczości (na tzw. pixelarcie)
