@@ -3,7 +3,7 @@ Konrad Stępniak
 Jan Janiszewski
 Kacper Baraniak 
 
-*Temat:* Gra platformowa zręcznościowa z elementami łamigłówkowymi
+*Temat:* Gra platformowa zręcznościowa z prostymi elementami łamigłówkowymi
 
 *Rodzaj Aplikacji:*
 Gra Komputerowa
@@ -16,7 +16,7 @@ Kamera znajduje się z popularnej dla dwuwymiarowych gier platformowych bocznej 
 Postać jest animowana zarówno dla animacji chodzenia, skakania jak i elementów walki. Postać może poruszać się w lewo oraz prawo a także wykonać skok. Ponadto postać może wykonywać tak zwane „wall-jumpy”, to znaczy postać przykleja się do ściany oraz posiada możliwość odskoczenia od ściany. Postać ma możliwość wykonania nagłego przyspieszenia ruchu w kierunku określonym przez gracza. Ponadto, postać w powietrzu ma możliwość wykonania dodatkowego skoku (tzw. double-jumpa).
 Opisane powyżej umiejętności postaci uzależnione są od ulepszaczy postaci, wpływającej na jej stan i umożliwiającej jej wykonywanie wymienionych czynności (double-jump, dash).
 Gracz posiada możliwość zmiany wektora grawitacji postaci. Działanie to jest również uzależnione od ulepszenia dla postaci, które postać nabywa w trakcie bądź automatycznie na początku nowej planszy.
-Podstawowym elementem łamigłówkowym są zmiany interakcji podłoża z postacią sterowane przez gracza.
+Podstawowym elementem łamigłówkowym będzie odpowiednia kolejność interakcji postaci z podłożami.
 W grze zaimplementowany jest prosty system walki z przeciwnikami.
 Gra posiada menu główne, ustawienia gry w których zmieniane mogą być takie parametry jak rozdzielczość gry, tryb okienkowy lub pełnoekranowy.
 Gra podzielona jest na poziomy, posiada funkcjonalność zapisu postępu w grze.
